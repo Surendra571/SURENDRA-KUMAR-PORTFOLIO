@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
   Briefcase,
@@ -16,6 +16,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
+import { Tilt3DCard } from "@/components/Tilt3DCard";
 import { HIGHLIGHTS, PROFILE } from "@/data/profile";
 
 const ICON_MAP = {
@@ -27,6 +28,7 @@ const ICON_MAP = {
 
 export function Hero() {
   const [downloadedToast, setDownloadedToast] = useState(false);
+  const prefersReducedMotion = useReducedMotion();
 
   const handleResumeClick = () => {
     setDownloadedToast(true);
@@ -38,6 +40,22 @@ export function Hero() {
       aria-label="Introduction"
       className="relative w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-8 sm:pt-12 pb-12"
     >
+      {/* Subtle 3D Floating Editorial Spheres */}
+      {!prefersReducedMotion && (
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden -z-10">
+          <motion.div
+            animate={{ y: [0, -14, 0], rotateZ: [0, 8, 0] }}
+            transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+            className="hidden md:block absolute top-10 right-[44%] w-16 h-16 rounded-full bg-gradient-to-br from-warm-cream via-blush-pink to-muted-rose/50 shadow-[0_14px_28px_-8px_rgba(117,93,89,0.28)] opacity-75"
+          />
+          <motion.div
+            animate={{ y: [0, 12, 0], x: [0, -6, 0] }}
+            transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
+            className="hidden lg:block absolute bottom-32 left-[46%] w-10 h-10 rounded-full bg-gradient-to-tr from-muted-rose/60 to-warm-cream shadow-[0_10px_20px_-6px_rgba(117,93,89,0.25)] opacity-70"
+          />
+        </div>
+      )}
+
       <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-8">
         {/* Left Column: Editorial Intro */}
         <motion.div
@@ -145,52 +163,73 @@ export function Hero() {
           )}
         </motion.div>
 
-        {/* Right Column: Actual Uploaded Portrait in Clean Rounded Editorial Composition */}
+        {/* Right Column: Interactive 3D Layered Portrait Composition */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.97 }}
+          initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.45, delay: 0.08, ease: [0.2, 0, 0, 1] }}
           className="lg:col-span-5 flex justify-center lg:justify-end"
         >
-          <div className="relative w-full max-w-[400px] sm:max-w-[430px]">
-            {/* Soft Blush Organic Backdrop */}
-            <div
-              aria-hidden="true"
-              className="absolute -inset-4 rounded-[36px] bg-soft-blush-blob/65 -rotate-2"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-2 rounded-[30px] bg-warm-cream/70 rotate-1"
-            />
-
-            {/* Hand-drawn Muted Rose Accent Rays */}
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 48 48"
-              fill="none"
-              className="absolute -top-6 -right-4 w-12 h-12 text-muted-rose z-20 pointer-events-none"
-            >
-              <path
-                d="M10 30L22 10M24 34L40 20M28 42L44 38"
-                stroke="currentColor"
-                strokeWidth="3"
-                strokeLinecap="round"
+          <div className="relative w-full max-w-[400px] sm:max-w-[430px] group">
+            <Tilt3DCard maxTilt={9} glareOpacity={0.25} className="rounded-[28px]">
+              {/* Soft Blush 3D Backplane */}
+              <div
+                aria-hidden="true"
+                style={{ transform: "translateZ(-24px)" }}
+                className="absolute -inset-4 rounded-[36px] bg-soft-blush-blob/70 -rotate-2 shadow-inner"
               />
-            </svg>
+              <div
+                aria-hidden="true"
+                style={{ transform: "translateZ(-10px)" }}
+                className="absolute inset-1.5 rounded-[30px] bg-warm-cream/75 rotate-1"
+              />
 
-            {/* Portrait Card */}
-            <div className="relative z-10 rounded-[28px] bg-warm-cream p-3 border border-outline-subtle/35 shadow-[0_18px_42px_-12px_rgba(23,20,20,0.12)]">
-              <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-[20px] bg-[#FFFFFF]">
-                <Image
-                  src={PROFILE.portraitPath}
-                  alt="Professional portrait of Surendra Kumar"
-                  fill
-                  priority
-                  sizes="(max-width: 768px) 90vw, 420px"
-                  className="object-cover object-top"
+              {/* Hand-drawn Muted Rose Accent Rays (Floating Z-Layer) */}
+              <motion.svg
+                aria-hidden="true"
+                viewBox="0 0 48 48"
+                fill="none"
+                style={{ transform: "translateZ(38px)" }}
+                animate={prefersReducedMotion ? undefined : { y: [0, -5, 0] }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute -top-6 -right-4 w-12 h-12 text-muted-rose z-20 pointer-events-none"
+              >
+                <path
+                  d="M10 30L22 10M24 34L40 20M28 42L44 38"
+                  stroke="currentColor"
+                  strokeWidth="3"
+                  strokeLinecap="round"
                 />
+              </motion.svg>
+
+              {/* Floating 3D Editorial Pill Badge */}
+              <motion.div
+                style={{ transform: "translateZ(42px)" }}
+                animate={prefersReducedMotion ? undefined : { y: [0, 5, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+                className="hidden sm:flex items-center gap-2 absolute -bottom-4 -left-5 z-20 px-4 py-2 rounded-full bg-near-black text-on-near-black text-xs font-medium shadow-[0_12px_24px_-6px_rgba(23,20,20,0.35)]"
+              >
+                <span className="w-2 h-2 rounded-full bg-muted-rose animate-pulse" aria-hidden="true" />
+                <span>Python · FastAPI · Django · AI</span>
+              </motion.div>
+
+              {/* Portrait Card */}
+              <div
+                style={{ transform: "translateZ(8px)" }}
+                className="relative z-10 rounded-[28px] bg-warm-cream p-3 border border-outline-subtle/35 shadow-[0_22px_48px_-14px_rgba(23,20,20,0.16)]"
+              >
+                <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-[20px] bg-[#FFFFFF]">
+                  <Image
+                    src={PROFILE.portraitPath}
+                    alt="Professional portrait of Surendra Kumar"
+                    fill
+                    priority
+                    sizes="(max-width: 768px) 90vw, 420px"
+                    className="object-cover object-top"
+                  />
+                </div>
               </div>
-            </div>
+            </Tilt3DCard>
           </div>
         </motion.div>
       </div>
@@ -200,7 +239,7 @@ export function Hero() {
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4, delay: 0.16, ease: [0.2, 0, 0, 1] }}
-        className="mt-12 rounded-[24px] bg-warm-cream border border-outline-subtle/30 shadow-[0_12px_32px_-8px_rgba(23,20,20,0.08)] p-5 sm:p-6"
+        className="mt-14 rounded-[24px] bg-warm-cream border border-outline-subtle/30 shadow-[0_12px_32px_-8px_rgba(23,20,20,0.08)] p-5 sm:p-6"
       >
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-outline-subtle/30">
           {HIGHLIGHTS.map((item) => {
@@ -208,9 +247,9 @@ export function Hero() {
             return (
               <div
                 key={item.title}
-                className="flex items-center gap-4 lg:px-6 first:lg:pl-2 last:lg:pr-2"
+                className="flex items-center gap-4 lg:px-6 first:lg:pl-2 last:lg:pr-2 transition-transform duration-200 hover:-translate-y-0.5"
               >
-                <div className="w-11 h-11 rounded-full bg-blush-pink/60 flex items-center justify-center shrink-0 text-near-black">
+                <div className="w-11 h-11 rounded-full bg-blush-pink/60 flex items-center justify-center shrink-0 text-near-black shadow-sm">
                   <Icon className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
