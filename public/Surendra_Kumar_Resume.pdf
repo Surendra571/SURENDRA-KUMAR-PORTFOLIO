@@ -1,0 +1,331 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 6671 >>
+stream
+BT
+/F2 20 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 755 Tm
+(SURENDRA KUMAR) Tj
+ET
+BT
+/F1 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 733 Tm
+(Backend Engineer | Forward Deployed Engineer | AI Engineer) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 718 Tm
+(Bengaluru, India  |  ksurendraa1.4@gmail.com  |  github.com/Surendra571  |  linkedin.com/in/surendra571) Tj
+ET
+0.78 0.64 0.62 RG 0.8 w
+48 706 m 564 706 l S
+BT
+/F2 11 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 692 Tm
+(SUMMARY) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 677 Tm
+(Early-career software engineer with a background in Computer Science \(B.Sc. AI/ML\) and Finance \(MBA\).) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 664 Tm
+(Focused on building practical AI applications, reliable Python backend systems, API integrations,) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 651 Tm
+(and deterministic validation pipelines. Philosophy: Let AI handle intelligence; let deterministic code protect correctness.) Tj
+ET
+0.78 0.64 0.62 RG 0.8 w
+48 639 m 564 639 l S
+BT
+/F2 11 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 625 Tm
+(TECHNICAL SKILLS) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 610 Tm
+(Backend:) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 598 Tm
+(Python, Django, Django REST Framework, FastAPI, Flask, Celery, REST APIs, WebSockets) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 584 Tm
+(Databases & Caching:) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 572 Tm
+(PostgreSQL \(pgvector\), MongoDB, Redis, SQLite, Alembic, Double-Entry Ledger Modeling) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 558 Tm
+(AI / LLM & ML:) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 546 Tm
+(OpenAI API, Gemini, Claude, LangChain, LangGraph, RAG, Embeddings, Vector DBs, Tool Calling, Scikit-learn) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 532 Tm
+(Frontend & Infrastructure:) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 520 Tm
+(React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Docker, Docker Compose, Git, GitHub, Vercel, Render) Tj
+ET
+0.78 0.64 0.62 RG 0.8 w
+48 508 m 564 508 l S
+BT
+/F2 11 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 494 Tm
+(SELECTED ENGINEERING PROJECTS) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 479 Tm
+(1. OrderShield AI ? E-Commerce Order Risk & Integration Reliability Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 466 Tm
+(Tech: Python 3.12, Django 5.1, DRF, React 18, TypeScript, PostgreSQL 16, Redis 7, Celery 5.4, Docker) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 454 Tm
+(- Built explainable 0-100 order risk scoring, customer/address verification, and RTO prevention workflows.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 442 Tm
+(- Implemented HMAC-SHA256 webhook verification, transactional outbox, exponential backoff + jitter, DLQ, and circuit breakers.) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 427 Tm
+(2. FinBridge ? AI-Assisted Bank Reconciliation Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 414 Tm
+(Tech: Python 3.12, FastAPI, React 18, TypeScript, PostgreSQL 16, LangGraph, OpenAI) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 402 Tm
+(- Built deterministic bank-to-ERP matching paired with LangGraph + OpenAI ambiguous transaction hypotheses.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 390 Tm
+(- Enforced double-entry balance validation, maker-checker dual control, multi-tenant isolation, and SHA-256 hash-chained audit logs.) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 375 Tm
+(3. CargoPulse ? B2B Logistics Accountability Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 362 Tm
+(Tech: Python 3.12, FastAPI, React 18, TypeScript, PostgreSQL 16, Celery, Docker) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 350 Tm
+(- Engineered pickup commitment monitoring, missed-pickup detection, replacement carrier ranking, and manager-approved recovery.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 338 Tm
+(- Implemented e-POD verification, freight reconciliation, transactional outbox, retries, and DLQ replay \(120+ backend tests\).) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 323 Tm
+(4. FieldOps AI ? Voice & Chat Field-Service Agent Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 310 Tm
+(Tech: Python 3.12, FastAPI, MongoDB, Redis, Celery, React 18, TypeScript, Scikit-learn) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 298 Tm
+(- Built voice/chat intake with prompt-injection filtering, schema validation, and explicit customer confirmation gates.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 286 Tm
+(- Implemented atomic 10-minute slot holds, optimistic locking, idempotent APIs, and multi-factor technician dispatch \(59 tests\).) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 271 Tm
+(5. MeetMind AI ? AI Meeting Intelligence Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 258 Tm
+(Tech: Python 3.12, Django 5.1, FastAPI, PostgreSQL \(pgvector\), Redis, Celery, WebSockets, React 18) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 246 Tm
+(- Built live WebSocket transcription, speaker diarization, async Celery pipelines, and tenant-scoped RAG meeting Q&A.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 234 Tm
+(- Added action-item extraction, Celery Beat deadline reminders, and conversational voice query routing \(129 tests\).) Tj
+ET
+BT
+/F2 10 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 219 Tm
+(6. AI-Powered Real-Time Customer Support Platform) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 206 Tm
+(Tech: Python, Django 5, DRF, React 19, PostgreSQL 15, OpenAI, drf-spectacular) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 194 Tm
+(- Built confidence-thresholded AI ticket triage, dynamic SLA timers, least-loaded agent routing, and RAG reply copilot.) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 182 Tm
+(- Implemented RBAC, immutable audit logs with sensitive-data masking, and ground-truth AI evaluation \(115 tests\).) Tj
+ET
+0.78 0.64 0.62 RG 0.8 w
+48 170 m 564 170 l S
+BT
+/F2 11 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 156 Tm
+(EDUCATION & CERTIFICATIONS) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 141 Tm
+(Master of Business Administration \(MBA\), Finance) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 129 Tm
+(St. John's College of Engineering and Technology | 2024 - 2026) Tj
+ET
+BT
+/F2 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 115 Tm
+(B.Sc. Computer Science \(AI/ML Specialization\)) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 103 Tm
+(Vyshnavi Degree College | 2019 - 2023) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 88 Tm
+(Certifications: Oracle OCI Generative AI Professional | AWS Cloud Practitioner | Microsoft Azure AZ-900 |) Tj
+ET
+BT
+/F1 9 Tf
+0.09 0.08 0.08 rg
+1 0 0 1 48 76 Tm
+(DeepLearning.AI Generative AI with LLMs | ChatGPT API Tool Use | HackerRank Python, SQL, JavaScript, Core Java.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000006934 00000 n 
+0000007070 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+7119
+%%EOF
